@@ -1,6 +1,6 @@
 # VibeResume · Vibe 简历
 
-[![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/license-MITNC--1.0-blue.svg)](LICENSE)
 [![Node.js](https://img.shields.io/badge/node-%3E%3D18-339933?logo=node.js&logoColor=white)](package.json)
 [![Web to PDF](https://img.shields.io/badge/web--to--PDF-Chromium-2563eb)](scripts/export-pdf.mjs)
 [![Vibe Coding](https://img.shields.io/badge/vibe-coding-ff69b4)](#像-vibe-coding-一样编辑简历)
@@ -43,7 +43,7 @@ VibeResume 的思路是：**把网页作为简历源文件，把 AI 当作编辑
 - **分类模板**：`templates/internship-employment/` 提供两种实习就业模板，`templates/research-application/` 提供科研申请模板。
 - **避免打印错位**：不依赖手动浏览器打印，不触发不可控的纸张边距、分页、缩放和 `@media print` 差异。
 - **AI 配套 Skill**：仓库内置 `vibe-resume-editor`，可以作为 Codex-style skill 即插即用。
-- **开源项目友好**：包含 README、License、示例 PDF、预览截图、导出脚本、依赖锁定和 mock 示例内容。
+- **项目发布友好**：包含 README、License、示例 PDF、预览截图、导出脚本、依赖锁定和 mock 示例内容。
 
 ## 快速开始
 
@@ -388,7 +388,7 @@ VibeResume 的灵感来源之一，是与 [he11x / kexin](https://github.com/he1
 
 ## 开源协议
 
-[MIT](LICENSE)
+**许可证：** 新授权覆盖的内容采用 [MITNC-1.0（MIT + NO CLAUDE）](LICENSE)，[既有 MIT 授权与版权声明](LICENSE-MIT) 继续有效。第三方代码见 [许可声明](THIRD_PARTY_NOTICES.md)。
 
 ---
 
@@ -405,7 +405,7 @@ VibeResume is a vibe-coding friendly web-to-PDF resume template repository. It i
 - **Template categories**: `templates/internship-employment/` contains standard one-page and dense technical layouts; `templates/research-application/` contains the research application layout.
 - **Print mismatch avoidance**: no manual browser print workflow, no unexpected print-media pagination.
 - **Codex-style skill included**: `skills/vibe-resume-editor/SKILL.md` gives agents project-specific editing and validation rules.
-- **Open-source ready**: MIT license, badges, preview screenshot, sample PDF, export script, and mock demo content.
+- **Project-ready**: license files, badges, preview screenshot, sample PDF, export script, and mock demo content.
 
 ### Quick Start
 
@@ -474,4 +474,4 @@ One source of inspiration for VibeResume was the conversation with [he11x / kexi
 
 ### License
 
-[MIT](LICENSE)
+**License:** [MITNC-1.0 (MIT + NO CLAUDE)](LICENSE) for material covered by the new grant. [Existing MIT grants and notices](LICENSE-MIT) are preserved. See also [third-party notices](THIRD_PARTY_NOTICES.md).
