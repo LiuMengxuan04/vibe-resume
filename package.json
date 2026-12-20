@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "description": "A vibe coding friendly web-to-PDF resume template.",
   "type": "module",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "repository": {
     "type": "git",
     "url": "git+ssh://git@github.com/LiuMengxuan04/vibe-resume.git"
